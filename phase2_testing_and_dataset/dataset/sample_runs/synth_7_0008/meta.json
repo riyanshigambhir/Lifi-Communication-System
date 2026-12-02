@@ -1,0 +1,26 @@
+{
+ "distance_cm": 5.5,
+ "rx_tilt_deg": 0.0,
+ "tx_tilt_deg": 0.0,
+ "offset_cm": 0.0,
+ "medium": "air",
+ "transmittance": 1.0,
+ "ambient_type": "dim",
+ "ambient_lux": 29.7,
+ "bit_ms": 200,
+ "source": "synth",
+ "spb": 20,
+ "bit_us": 200000,
+ "n_frames": 32,
+ "seed": 203,
+ "sync_wire": true,
+ "a0_polarity": -1,
+ "sim": {
+  "tx_clock_err": 0.00109,
+  "rx_clock_err": 0.00257,
+  "led_lux": 393.67,
+  "comparator_v": 3.063,
+  "r10_ohm": 20270
+ },
+ "run_id": "synth_7_0008"
+}

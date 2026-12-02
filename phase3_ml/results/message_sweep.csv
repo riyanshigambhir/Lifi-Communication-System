@@ -1,0 +1,31 @@
+run,conditions,firmware,ml_single,ml_combined,decoded
+synth_7_0059,6cm 200ms window air,0,0.0,0,(no frames found: the preamble )
+synth_7_0217,5cm 150ms window air tx30,0,0.0,0,(no frames found: the preamble )
+synth_7_0132,15cm 150ms window air,0,0.0,0,(no frames found: the preamble )
+synth_7_0279,6cm 150ms dim air,10,10.0,10,HELLO LIFI
+synth_7_0565,20cm 200ms window air,0,0.0,0,(no frames found: the preamble )
+synth_7_0208,5cm 200ms tube_lamp glass rx15,0,9.67,10,HELLO LIFI
+synth_7_0570,19cm 200ms dark air,0,10.0,10,HELLO LIFI
+synth_7_0494,34cm 200ms dim blue_cellophane,0,9.67,10,HELLO LIFI
+synth_7_0083,10cm 200ms dim air,10,10.0,10,HELLO LIFI
+synth_7_0062,21cm 200ms dim air,10,10.0,10,HELLO LIFI
+synth_7_0052,5cm 200ms dark air rx60,10,10.0,10,HELLO LIFI
+synth_7_0156,10cm 200ms dim air tx30,10,10.0,10,HELLO LIFI
+synth_7_0244,5cm 200ms dim air,10,10.0,10,HELLO LIFI
+synth_7_0257,28cm 200ms dim glass rx15,0,10.0,10,HELLO LIFI
+synth_7_0323,6cm 125ms dim air,10,10.0,10,HELLO LIFI
+synth_7_0241,4cm 125ms dim air rx60,9,10.0,10,HELLO LIFI
+synth_7_0351,8cm 200ms dim glass,10,10.0,10,HELLO LIFI
+synth_7_0362,5cm 200ms dim air rx60,10,10.0,10,HELLO LIFI
+synth_7_0144,4cm 50ms dim air,0,10.0,10,HELLO LIFI
+synth_7_0129,6cm 200ms dim air rx30 tx60,0,10.0,10,HELLO LIFI
+synth_7_0018,30cm 150ms dim air,0,10.0,10,HELLO LIFI
+synth_7_0428,5cm 200ms dim frosted_plastic,10,10.0,10,HELLO LIFI
+synth_7_0410,13cm 125ms dim air,10,10.0,10,HELLO LIFI
+synth_7_0398,17cm 200ms dim air,0,10.0,10,HELLO LIFI
+synth_7_0470,5cm 200ms dark air,4,10.0,10,HELLO LIFI
+synth_7_0442,6cm 200ms tube air,0,10.0,10,HELLO LIFI
+synth_7_0480,6cm 200ms dim blue_cellophane,10,10.0,10,HELLO LIFI
+synth_7_0532,6cm 200ms dim air,10,10.0,10,HELLO LIFI
+synth_7_0522,15cm 150ms dim air,10,10.0,10,HELLO LIFI
+synth_7_0596,5cm 200ms dark air,10,10.0,10,HELLO LIFI

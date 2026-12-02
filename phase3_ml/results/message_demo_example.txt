@@ -1,0 +1,30 @@
+Model: logreg (C=0.01), policy: parity repair, confidence >= 0.15
+Conditions from manual conditions:
+  distance_cm=5.0, rx_tilt_deg=0.0, tx_tilt_deg=0.0, offset_cm=0.0, medium=air, transmittance=1.0, ambient_type=lamp, ambient_lux=830.0, bit_ms=200
+Sending "BITS PILANI" as STX + 11 characters, 5 times = 60 frames (336 s of light at 200 ms/bit). Simulating...
+
+Frames on the grid: 62 (48 with a visible preamble). STX decoded cleanly in 5 frame(s); STX pattern repeats every 12 frames -> message length 11.
+
+FRAME BY FRAME   ('_' = frame lost or rejected)
+  rep | firmware     | ML, single frames
+    1 | ___________  | BIT__PIL_NI 
+    2 | ___________  | BITS PILANI 
+    3 | ___________  | BITS PILANI 
+    4 | ___________  | BITS _ILANI 
+    5 | ___________  | BITS PI_ANI 
+
+FINAL MESSAGE
+  firmware, best of all repetitions : "___________"
+  ML, repetitions combined          : "BITS PILANI"
+  sent                              : "BITS PILANI"
+  characters correct                : ML 11/11, firmware 0/11
+  confidence per character (copies used): B:1.00(5) I:1.00(5) T:1.00(5) S:1.00(5)  :1.00(5) P:1.00(5) I:1.00(5) L:1.00(5) A:1.00(5) N:1.00(5) I:1.00(5)
+
+HOW CHARACTER 4 WAS RECOVERED  (data bits D7..D0 + parity; numbers = model P(bit = 1))
+  rep 1: 0.43 0.94 0.13 0.88 0.31 0.04 0.97 0.97 0.32   alone -> '_'  [used]
+  rep 2: 0.10 0.89 0.10 0.98 0.10 0.23 0.97 0.90 0.04   alone -> 'S'  [used]
+  rep 3: 0.03 0.95 0.16 0.99 0.37 0.09 0.92 0.91 0.19   alone -> 'S'  [used]
+  rep 4: 0.09 0.98 0.03 0.96 0.35 0.04 0.97 0.88 0.40   alone -> 'S'  [used]
+  rep 5: 0.02 0.95 0.07 0.96 0.14 0.08 0.95 0.97 0.20   alone -> 'S'  [used]
+  sum of LLR: -12.2 +14.6 -12.0 +16.6 -6.0 -12.3 +15.6 +13.2 -7.3   (LLR = log(P/(1-P)), > 0 means 1)
+  combined bits 01010011 parity 0 -> 'S' (parity check passes)
